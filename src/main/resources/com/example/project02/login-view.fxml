@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="423.0" prefWidth="608.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.project02.LoginController" stylesheets="@style.css">
+    <children>
+        <Label layoutX="60" layoutY="40" style="-fx-font-size: 32px;" text="Login" />
+
+        <Label layoutX="155.0" layoutY="116.0" text="Email" />
+        <TextField fx:id="emailField" layoutX="155.0" layoutY="140" prefHeight="30" prefWidth="281.0" promptText="Enter Email" />
+
+        <Label layoutX="158.0" layoutY="192.0" text="Password" />
+        <PasswordField fx:id="passwordField" layoutX="155.0" layoutY="209.0" prefHeight="30" prefWidth="281.0" promptText="Enter Password" />
+
+        <Label fx:id="statusLabel" layoutX="155.0" layoutY="255" prefHeight="20" prefWidth="281.0" />
+
+        <Button layoutX="155.0" layoutY="285.0" onAction="#onLoginButtonClick" prefHeight="30" prefWidth="119.0" text="Login" />
+        <Button layoutX="317.0" layoutY="285.0" onAction="#onCancelButtonClick" prefHeight="30" prefWidth="119.0" text="Cancel" />
+        <Button layoutX="233.0" layoutY="333.0" mnemonicParsing="false" onAction="#onForgotPasswordButtonClick" prefHeight="30.0" prefWidth="119.0" text="Forgot Password" />
+    </children>
+
+</AnchorPane>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="423.0" prefWidth="608.0" stylesheets="@style.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.project02.SignupController">
+    <children>
+        <Label layoutX="60" layoutY="40" style="-fx-font-size: 32px; -fx-font-weight: bold;" text="Signup" />
+
+        <Label layoutX="155.0" layoutY="79.0" text="First Name" />
+        <TextField fx:id="firstNameField" layoutX="155.0" layoutY="99.0" prefHeight="30" prefWidth="281.0" promptText="First Name" />
+
+        <Label layoutX="155.0" layoutY="145.0" text="Last Name" />
+        <TextField fx:id="lastNameField" layoutX="155.0" layoutY="165.0" prefHeight="30" prefWidth="281.0" promptText="Last Name" />
+
+        <Label layoutX="155.0" layoutY="210.0" text="Email" />
+        <TextField fx:id="emailField" layoutX="155.0" layoutY="230.0" prefHeight="30" prefWidth="281.0" promptText="Enter Email" />
+
+        <Label layoutX="155.0" layoutY="281.0" text="Password" />
+        <PasswordField fx:id="passwordField" layoutX="155.0" layoutY="301.0" prefHeight="30" prefWidth="281.0" promptText="Enter Password" />
+
+        <HBox layoutX="155.0" layoutY="380.0" spacing="10" />
+
+        <Label fx:id="statusLabel" layoutX="155.0" layoutY="392.0" prefHeight="20" prefWidth="281.0" />
+          <Button layoutX="155.0" layoutY="342.0" mnemonicParsing="false" onAction="#onSignupButtonClick" prefHeight="30" prefWidth="119.0" text="Signup" />
+          <Button layoutX="311.0" layoutY="342.0" mnemonicParsing="false" onAction="#onCancelButtonClick" prefHeight="30" prefWidth="119.0" text="Cancel" />
+    </children>
+</AnchorPane>

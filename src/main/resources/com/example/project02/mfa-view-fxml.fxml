@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="430.0" prefWidth="620.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.project02.MfaController">
+  <children>
+    <Label layoutX="40.0" layoutY="30.0" prefWidth="540" text="Copy the following link and paste it into your browser (or add it to your authenticator app):" wrapText="true" />
+    <TextField fx:id="linkField" editable="false" layoutX="40.0" layoutY="80.0" prefWidth="420.0" />
+    <Button fx:id="copyButton" layoutX="480.0" layoutY="80.0" mnemonicParsing="false" onAction="#onCopyClick" prefHeight="30" prefWidth="60" text="Copy" />
+
+    <Label layoutX="40.0" layoutY="140.0" text="Enter the 6-digit code from your authenticator:" />
+    <TextField fx:id="codeField" layoutX="40.0" layoutY="165.0" prefHeight="30.0" prefWidth="200.0" />
+
+    <Button fx:id="verifyButton" layoutX="40.0" layoutY="215.0" mnemonicParsing="false" onAction="#onVerifyClick" prefHeight="30" prefWidth="119.0" text="Verify" />
+    <Button layoutX="166.0" layoutY="215.0" mnemonicParsing="false" onAction="#onCancelClick" prefHeight="30" prefWidth="119.0" text="Cancel" />
+
+    <Label fx:id="statusLabel" layoutX="40.0" layoutY="260.0" prefHeight="26.0" prefWidth="540.0" />
+  </children>
+</AnchorPane>

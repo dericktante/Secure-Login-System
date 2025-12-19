@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="400" prefWidth="600" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.project02.MainController" stylesheets="@style.css">
+    <children>
+        <Button layoutX="250.0" layoutY="170.0" onAction="#onLoginButtonClick" prefHeight="30" prefWidth="100" text="Login" />
+        <Button layoutX="250.0" layoutY="212.0" onAction="#onSignupButtonClick" prefHeight="30" prefWidth="100" text="Signup" />
+        <Label fx:id="loginStatusLabel" layoutX="162.0" layoutY="257.0" prefHeight="35" prefWidth="277.0" />
+    </children>
+</AnchorPane>
